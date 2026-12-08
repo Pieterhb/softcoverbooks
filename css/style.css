@@ -1046,6 +1046,53 @@ body.fotoverhale-page .book-meta,
   color: var(--pulp-gold);
 }
 
+/* Centered Social Icons Strip (above divider line) */
+.footer-social-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 18px;
+}
+
+.footer-social-label {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--pulp-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-right: 4px;
+}
+
+.footer-social-link {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(223, 213, 190, 0.2);
+  color: #DFD5BE;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.footer-social-link svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+}
+
+.footer-social-link:hover {
+  transform: translateY(-2px);
+  background: var(--pulp-gold);
+  border-color: var(--pulp-gold);
+  color: var(--ink-dark);
+}
+
 .footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   padding-top: 16px;
